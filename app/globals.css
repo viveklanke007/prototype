@@ -46,3 +46,11 @@ body {
   background-color: #1B5E20;
   color: #FAF5EF;
 }
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}

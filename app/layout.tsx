@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import FloatingWhatsApp from "@/components/layout/FloatingWhatsApp";
+import CustomCursor from "@/components/ui/CustomCursor";
 
 export const metadata: Metadata = {
   title: "Talegaon Properties | Real Estate in Talegaon Dabhade",
@@ -26,6 +27,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen flex flex-col bg-[#FAFBF9] text-[#141C15] antialiased font-sans">
+        <CustomCursor />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
